@@ -15,3 +15,16 @@ navigation:
       - page: Runnable Endpoint
         path: ./pages/runnable-endpoint.mdx
         slug: runnable-endpoint
+      - page: FAQ Snippet
+        path: ./pages/faq-snippet.mdx
+        slug: faq-snippet
+      - page: Hidden Page
+        path: ./pages/hidden-page.mdx
+        slug: hidden-page
+        hidden: true
+      - page: Long Page
+        path: ./pages/long-page.mdx
+        slug: long-page
+      - page: XSS Payload
+        path: ./pages/xss-payload.mdx
+        slug: xss-payload

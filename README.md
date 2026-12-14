@@ -11,9 +11,13 @@ This is test scaffolding, not a customer or demo site. Do not treat any page as 
 |---|---|---|
 | `unknown-mdx` | `fern/pages/unknown-mdx.mdx` | FERN-307 UC-01..04 — an unknown tag renders as a locked source block, edits elsewhere don't touch it, typing into it is a no-op |
 | `runnable-endpoint` | `fern/pages/runnable-endpoint.mdx` | FERN-307 UC-05 — a `RunnableEndpoint` page opens with no "Unsupported markdown tag" message |
+| `faq-snippet` | `fern/pages/faq-snippet.mdx` | FERN-307 FS-01 — a Help Center FAQ snippet link stays a link when other text is edited (ElevenLabs, Pylon #22382) |
+| `hidden-page` | `fern/pages/hidden-page.mdx` | FERN-307 FS-04/05 — a `hidden: true` page opens with no "Something went wrong" and stays hidden after save (Transak, Pylon #20344) |
+| `long-page` | `fern/pages/long-page.mdx` | FERN-308 LP-03/04/06 — typing latency, time-to-first-edit, and Chrome scroll stability on a long page |
+| `xss-payload` | `fern/pages/xss-payload.mdx` | FERN-310 XS-01 — script / event-handler payloads stay inert in the editor |
 
-Add future editor fixtures (hidden page, FAQ snippet, long page, XSS payload, …) as new pages here.
-Keep each page minimal and self-contained so one fixture can't break publish for the whole site.
+Add future editor fixtures as new pages here. Keep each page minimal and self-contained so one fixture
+can't break publish for the whole site.
 
 ## Orgs / environments
 

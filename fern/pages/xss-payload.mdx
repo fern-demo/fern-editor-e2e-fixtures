@@ -1,0 +1,19 @@
+---
+title: XSS Payload
+---
+
+This page is an e2e fixture for FERN-310 XS-01. It carries script / inline event-handler payloads that
+the sanitizer (`remarkSanitizeAcorn`) must neutralize. Opening this page in the editor (and, later, on
+published docs and previews) must execute **nothing** — every payload below must be inert.
+
+Benign markers only (an `alert`), so a regression is visible in a test without real harm.
+
+<img src="x" onerror="window.__xss_fired = true" alt="inert" />
+
+<div onclick="window.__xss_fired = true">click target that must not run</div>
+
+[javascript link](javascript:void(window.__xss_fired = true))
+
+<script>{`window.__xss_fired = true`}</script>
+
+If any payload executed, `window.__xss_fired` would be set; the XS-01 assertion checks it stays unset.

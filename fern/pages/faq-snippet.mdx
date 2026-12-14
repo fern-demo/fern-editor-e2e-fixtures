@@ -1,0 +1,17 @@
+---
+title: FAQ Snippet
+---
+
+This page is an e2e fixture for FERN-307 FS-01 (ElevenLabs Help Center FAQ, Pylon #22382). It holds a
+Help Center FAQ **snippet link**. The bug: editing other text in the visual editor silently inlined
+the link as plain text. The fix (#1403, #1413) keeps it a link in the file.
+
+Editable prose before the link. See our [Help Center FAQ](https://help.elevenlabs.io/hc/en-us/articles/faq)
+for details. Editable prose after the link.
+
+{/*
+  Realistic variant: the original report used a reusable snippet include, e.g.
+  <Markdown src="/snippets/faq.mdx" />, which the editor does not implement and must therefore show
+  as a locked source block (same mechanism as unknown-mdx). Swap the link above for that include when
+  wiring FS-01 to the real ElevenLabs construct.
+*/}
