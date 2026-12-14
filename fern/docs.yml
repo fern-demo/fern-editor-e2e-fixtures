@@ -1,30 +1,25 @@
-# Prod org: fern-editor-smoke-test-prod · Beta org: fern-editor-smoke-test-beta
-# `organization` in fern.config.json is set to prod; swap it (or use an env-specific config)
-# when publishing this same repo to the beta org. Confirm the real instance URLs on publish.
 instances:
   - url: fern-editor-smoke-test-prod.docs.buildwithfern.com
 
 title: Editor e2e fixtures
 
 navigation:
-  - section: Editor e2e fixtures
-    contents:
-      - page: Unknown MDX
-        path: ./pages/unknown-mdx.mdx
-        slug: unknown-mdx
-      - page: Runnable Endpoint
-        path: ./pages/runnable-endpoint.mdx
-        slug: runnable-endpoint
-      - page: FAQ Snippet
-        path: ./pages/faq-snippet.mdx
-        slug: faq-snippet
-      - page: Hidden Page
-        path: ./pages/hidden-page.mdx
-        slug: hidden-page
-        hidden: true
-      - page: Long Page
-        path: ./pages/long-page.mdx
-        slug: long-page
-      - page: XSS Payload
-        path: ./pages/xss-payload.mdx
-        slug: xss-payload
+  - page: Unknown MDX
+    path: ./pages/unknown-mdx.mdx
+    slug: unknown-mdx
+  - page: Runnable Endpoint
+    path: ./pages/runnable-endpoint.mdx
+    slug: runnable-endpoint
+  - page: FAQ Snippet
+    path: ./pages/faq-snippet.mdx
+    slug: faq-snippet
+  - page: Hidden Page
+    path: ./pages/hidden-page.mdx
+    slug: hidden-page
+    hidden: true
+  - page: Long Page
+    path: ./pages/long-page.mdx
+    slug: long-page
+  - page: XSS Payload
+    path: ./pages/xss-payload.mdx
+    slug: xss-payload
