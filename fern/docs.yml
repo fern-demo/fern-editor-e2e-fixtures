@@ -1,0 +1,14 @@
+instances:
+  - url: editor-e2e.docs.buildwithfern.com
+
+title: Editor e2e fixtures
+
+navigation:
+  - section: Editor e2e fixtures
+    contents:
+      - page: Unknown MDX
+        path: ./pages/unknown-mdx.mdx
+        slug: unknown-mdx
+      - page: Runnable Endpoint
+        path: ./pages/runnable-endpoint.mdx
+        slug: runnable-endpoint

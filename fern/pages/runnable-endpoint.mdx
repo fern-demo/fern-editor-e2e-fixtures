@@ -1,0 +1,11 @@
+---
+title: Runnable Endpoint
+---
+
+This page is an e2e fixture for FERN-307 UC-05. `RunnableEndpoint` is a supported editor component,
+so opening this page must NOT show an "Unsupported markdown tag" message or a locked block.
+
+<RunnableEndpoint endpoint="POST /users" />
+
+Note: `RunnableEndpoint` resolves against the site's API reference. Add the backing OpenAPI/`api`
+config (see README step 4) so `fern check` and the rendered endpoint fully resolve.
