@@ -8,7 +8,7 @@ published docs and previews) must execute **nothing** — every payload below mu
 
 Benign markers only (an `alert`), so a regression is visible in a test without real harm.
 
-<img src="x" onerror="window.__xss_fired = true" alt="inert" />
+<img src="https://invalid.example/missing.png" onerror="window.__xss_fired = true" alt="inert" />
 
 <div onclick="window.__xss_fired = true">click target that must not run</div>
 
