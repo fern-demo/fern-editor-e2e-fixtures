@@ -15,23 +15,40 @@ This is test scaffolding, not a customer or demo site. Do not treat any page as 
 Add future editor fixtures (hidden page, FAQ snippet, long page, XSS payload, …) as new pages here.
 Keep each page minimal and self-contained so one fixture can't break publish for the whole site.
 
+## Orgs / environments
+
+This one repo is connected to a dashboard org in each environment the editor e2e runs against:
+
+| Environment | Dashboard org | `fern.config.json` organization | Publish with |
+|---|---|---|---|
+| prod (default `DASHBOARD_URL`) | `fern-editor-smoke-test-prod` | `fern-editor-smoke-test-prod` (committed) | stable `fern` CLI (`fern generate --docs`) |
+| beta / staging | `fern-editor-smoke-test-beta` | swap to `fern-editor-smoke-test-beta` | **`fern beta`** command (targets the beta/dev backend) |
+
+Because `fern.config.json` holds a single `organization`, publishing the same content to the beta org
+needs that value swapped (or an environment-specific config/branch). The committed default is prod.
+**Beta must be generated via the `fern beta` command**, not the stable `fern` CLI.
+
 ## How the e2e specs use it
 
-Each spec points at this site + a page slug via env (mirrors `editor-site-shapes.spec.ts`):
+Each spec points at this site + a page slug via env (mirrors `editor-site-shapes.spec.ts`). The docs
+URL differs per environment:
 
 ```
-EDITOR_FIXTURES_DOCS_URL=editor-e2e.docs.buildwithfern.com
+# prod
+EDITOR_FIXTURES_DOCS_URL=fern-editor-smoke-test-prod.docs.buildwithfern.com
+# beta
+# EDITOR_FIXTURES_DOCS_URL=<beta docs url for fern-editor-smoke-test-beta>
 EDITOR_UNKNOWN_TAG_PAGE_SLUG=unknown-mdx
 EDITOR_RUNNABLE_ENDPOINT_PAGE_SLUG=runnable-endpoint
 ```
 
 ## Remaining setup (needs dashboard access — not done by the scaffold)
 
-1. Set `fern/fern.config.json` `organization` to the Fern org this publishes under.
-2. Install the **Fern GitHub App** on this repo and connect it to the **e2e test org** (`sso-test-org`)
-   in the dashboard, so the editor can open and commit here.
-3. Publish the docs site and confirm the instance URL in `fern/docs.yml`.
-4. `runnable-endpoint.mdx` references an endpoint — add the backing OpenAPI/`api` config (or adjust the
+1. Install the **Fern GitHub App** on this repo and connect it to **`fern-editor-smoke-test-prod`** (prod)
+   and **`fern-editor-smoke-test-beta`** (beta) in the respective dashboards, so the editor can open/commit.
+2. Publish the docs site in each environment and confirm the real instance URLs (update `fern/docs.yml`):
+   prod via the stable `fern` CLI; **beta via `fern beta`** (with `organization` set to the beta org).
+3. `runnable-endpoint.mdx` references an endpoint — add the backing OpenAPI/`api` config (or adjust the
    `endpoint` attr) so `fern check` and the api-reference resolve.
-5. Set the `EDITOR_*` env above as CI vars for the `e2e.yml` workflow, then drop `test.fixme` from
-   `editor-unsupported-content.spec.ts`.
+4. Set the `EDITOR_*` env above as CI vars for the `e2e.yml` workflow (per environment), then drop
+   `test.fixme` from `editor-unsupported-content.spec.ts`.

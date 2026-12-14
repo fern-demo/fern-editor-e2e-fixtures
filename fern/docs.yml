@@ -1,5 +1,8 @@
+# Prod org: fern-editor-smoke-test-prod · Beta org: fern-editor-smoke-test-beta
+# `organization` in fern.config.json is set to prod; swap it (or use an env-specific config)
+# when publishing this same repo to the beta org. Confirm the real instance URLs on publish.
 instances:
-  - url: editor-e2e.docs.buildwithfern.com
+  - url: fern-editor-smoke-test-prod.docs.buildwithfern.com
 
 title: Editor e2e fixtures
 
