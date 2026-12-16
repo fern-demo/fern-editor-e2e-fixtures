@@ -1,0 +1,223 @@
+---
+title: All Fern Components
+slug: all-fern-components
+---
+
+## Accordion
+
+<AccordionGroup>
+  <Accordion title="Before you start" defaultOpen={true}>
+    Create an account and open your project dashboard.
+  </Accordion>
+  <Accordion title="Where do I find my API key?">
+    Open **Settings → API keys** to create or manage keys.
+  </Accordion>
+</AccordionGroup>
+
+## Anchor
+
+Jump to the [API key reminder](#editor-test-api-key).
+
+<Anchor id="editor-test-api-key">Keep your API key on the server.</Anchor>
+
+## Aside
+
+<Aside>
+  Save a copy of your configuration before switching environments.
+</Aside>
+
+## Badge
+
+Plant Care API <Badge intent="info">v2.1.0</Badge>
+
+## Button
+
+<Button intent="primary" href="#editor-test-api-key">View API key reminder</Button>
+
+## Callout
+
+<Note>
+  Sandbox requests do not affect production data.
+</Note>
+
+## Card
+
+<Card title="Fern component library" icon="regular book" href="https://buildwithfern.com/learn/docs/writing-content/components/overview">
+  Browse the components available for your docs.
+</Card>
+
+## Code block
+
+```json Example request
+{
+  "name": "Monstera deliciosa",
+  "wateringDays": 7
+}
+```
+
+## Color
+
+<Color variant="compact">
+  <Color.Item name="primary" value="#16a34a" />
+  <Color.Item name="surface" value={{ light: "#ffffff", dark: "#0b0b0b" }} />
+</Color>
+
+## Copy
+
+Copy the environment variable name: <Copy>PLANT_API_KEY</Copy>.
+
+## Download
+
+<Download src="./assets/all-about-ferns.pdf">Download the fern care guide (PDF)</Download>
+
+## Endpoint bundle
+
+<EndpointBundle
+  title="Ask Fern endpoints"
+  endpoints={["POST /chat/{domain}", "GET /queries/{domain}"]}
+/>
+
+## Endpoint request snippet
+
+<EndpointRequestSnippet endpoint="POST /chat/{domain}" />
+
+## Endpoint response snippet
+
+<EndpointResponseSnippet endpoint="POST /chat/{domain}" />
+
+## Endpoint schema snippet
+
+<EndpointSchemaSnippet endpoint="POST /chat/{domain}" />
+
+## Webhook payload snippet
+
+<WebhookPayloadSnippet webhook="on-conversation-completed" />
+
+## Files
+
+<Files>
+  <Folder name="src" defaultOpen>
+    <File name="garden.ts" />
+  </Folder>
+  <File name="README.md" />
+</Files>
+
+## Frame
+
+<Frame caption="Plant gallery preview">
+  <img src="https://placehold.co/600x240/png?text=Plant+gallery" alt="Placeholder for the plant gallery" />
+</Frame>
+
+## GitHub repository
+
+<GitHub.Repo repo="fern-api/fern" />
+
+## Icon
+
+<Icon icon="seedling" /> Plant care
+
+## If
+
+<If products={["legacy"]} not>
+  This setup guide is available outside the legacy product.
+</If>
+
+## Indent
+
+Set your API key before starting the app.
+
+<Indent>
+  For local development, set it in your shell or an untracked environment file.
+</Indent>
+
+## Parameter field
+
+<ParamField path="name" type="string" required={true}>
+  The common or scientific name of the plant.
+</ParamField>
+
+## Prompt
+
+<Prompt title="Draft a plant care checklist">
+Create a weekly checklist for caring for a Monstera in bright, indirect light.
+</Prompt>
+
+## Runnable endpoint
+
+<RunnableEndpoint endpoint="POST /chat/{domain}" />
+
+## Schema
+
+<Schema type="AIChatConfig" />
+
+## Scroll walkthrough
+
+<ScrollWalkthrough>
+  <Step title="Define the plant name" file="garden.ts" focus="1">
+    Store the plant name as a constant.
+  </Step>
+  <Step title="Print the name" file="garden.ts" focus="2">
+    Log the name to verify the record.
+  </Step>
+
+  ```ts garden.ts
+  const plant = "Monstera deliciosa";
+  console.log(plant);
+  ```
+</ScrollWalkthrough>
+
+## Step
+
+<Steps>
+  <Step title="Create a project">
+    Open the dashboard and select **New project**.
+  </Step>
+  <Step title="Save your API key">
+    Create an API key in **Settings** and store it in your password manager.
+  </Step>
+</Steps>
+
+## Table
+
+| Plant | Light | Watering interval |
+| --- | --- | --- |
+| Fern | Partial shade | 7 days |
+| Monstera | Bright, indirect light | 10 days |
+
+## Tab
+
+<Tabs>
+  <Tab title="Sandbox">
+    Test your integration with sample data.
+  </Tab>
+  <Tab title="Production">
+    Connect your integration to live data.
+  </Tab>
+</Tabs>
+
+## Tile
+
+<Tile href="https://buildwithfern.com/learn/docs/writing-content/components/overview" title="Component library" description="Browse Fern's built-in components.">
+  <Icon icon="seedling" />
+</Tile>
+
+## Tooltip
+
+Use the <Tooltip tip="An isolated environment for testing without changing live data.">sandbox</Tooltip> for your first request.
+
+## Update
+
+<Update label="2026-10-29" description="v1.2.0" tags={["Feature", "Fix"]}>
+  Added bulk plant imports and fixed pagination for large gardens.
+</Update>
+
+## Versions
+
+<Versions>
+  <Version version="v2.0" title="Version 2.0" default>
+    Use the **Plants** page to add a plant to your garden.
+  </Version>
+  <Version version="v1.0" title="Version 1.0">
+    Use the **Garden** page to add a plant.
+  </Version>
+</Versions>

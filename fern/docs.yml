@@ -23,3 +23,5 @@ navigation:
   - page: XSS Payload
     path: ./pages/xss-payload.mdx
     slug: xss-payload
+  - page: All Fern Components
+    path: ./pages/all-fern-components.mdx
