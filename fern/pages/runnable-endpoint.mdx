@@ -2,9 +2,21 @@
 title: Runnable Endpoint
 ---
 
-Editor e2e fixture for FERN-307 UC-05. RunnableEndpoint is a supported component, so this page opens
-cleanly and renders it as a component rather than an error.
+Editor e2e fixture for FERN-307 UC-05 plus the endpoint components. These all resolve against the
+petstore API defined in `fern/openapi/openapi.yml` (API Reference in the nav).
 
-<RunnableEndpoint endpoint="POST /users" />
+## Runnable Endpoint
 
-RunnableEndpoint resolves against the site API reference; add an api config so it fully resolves.
+<RunnableEndpoint endpoint="POST /pets" />
+
+## Endpoint Request Snippet
+
+<EndpointRequestSnippet endpoint="POST /pets" />
+
+## Endpoint Response Snippet
+
+<EndpointResponseSnippet endpoint="POST /pets" />
+
+## Endpoint Schema Snippet
+
+<EndpointSchemaSnippet endpoint="GET /pets/{petId}" />

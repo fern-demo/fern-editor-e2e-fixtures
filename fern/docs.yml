@@ -4,6 +4,7 @@ instances:
 title: Editor e2e fixtures
 
 navigation:
+  - api: API Reference
   - page: Unknown MDX
     path: ./pages/unknown-mdx.mdx
     slug: unknown-mdx
